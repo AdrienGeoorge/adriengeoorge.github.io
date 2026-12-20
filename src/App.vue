@@ -1,32 +1,83 @@
 <script setup>
-import { RouterLink, RouterView } from 'vue-router'
+import { ref, onMounted, onBeforeUnmount } from 'vue'
+import HomeView from './views/HomeView.vue'
+import ProjectsView from './views/ProjectsView.vue'
+import CarrerView from './views/CarrerView.vue'
+import AboutView from './views/AboutView.vue'
+
+const sections = ['accueil', 'projets', 'parcours', 'a-propos']
+const activeSection = ref(sections[0])
+
+let ticking = false
+
+const updateActiveSection = () => {
+  ticking = false
+  const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2
+  if (atBottom) {
+    activeSection.value = sections[sections.length - 1]
+    return
+  }
+  let current = sections[0]
+  for (const id of sections) {
+    const section = document.getElementById(id)
+    if (section && section.getBoundingClientRect().top <= window.innerHeight * 0.4) {
+      current = id
+    }
+  }
+  activeSection.value = current
+}
+
+const onScroll = () => {
+  if (!ticking) {
+    ticking = true
+    window.requestAnimationFrame(updateActiveSection)
+  }
+}
+
+onMounted(() => {
+  window.addEventListener('scroll', onScroll, { passive: true })
+  window.addEventListener('resize', onScroll)
+  updateActiveSection()
+})
+
+onBeforeUnmount(() => {
+  window.removeEventListener('scroll', onScroll)
+  window.removeEventListener('resize', onScroll)
+})
 </script>
 
 <template>
   <div class="main">
     <nav>
-      <RouterLink to="/" title="Accueil">
+      <a href="#accueil" title="Accueil" :class="{ active: activeSection === 'accueil' }">
         <img src="@/assets/images/emojis/house.png" alt="Accueil" class="emoji-icon">
         <span>Accueil</span>
-      </RouterLink>
-      <RouterLink to="/about" title="A propos de moi">
-        <img src="@/assets/images/me-small.png" alt="A propos de moi" class="me-small">
-        <span>A propos de moi</span>
-      </RouterLink>
-      <RouterLink to="/carrer" title="Mon parcours">
-        <img src="@/assets/images/emojis/books.png" alt="Mon parcours" class="emoji-icon">
-        <span>Parcours</span>
-      </RouterLink>
-      <RouterLink to="/projects" title="Mes projets">
+      </a>
+      <a href="#projets" title="Mes projets" :class="{ active: activeSection === 'projets' }">
         <img src="@/assets/images/emojis/computer.png" alt="Mes projets" class="emoji-icon">
         <span>Projets</span>
-      </RouterLink>
+      </a>
+      <a href="#parcours" title="Mon parcours" :class="{ active: activeSection === 'parcours' }">
+        <img src="@/assets/images/emojis/books.png" alt="Mon parcours" class="emoji-icon">
+        <span>Parcours</span>
+      </a>
+      <a href="#a-propos" title="A propos de moi" :class="{ active: activeSection === 'a-propos' }">
+        <img src="@/assets/images/me-small.png" alt="A propos de moi" class="me-small">
+        <span>À propos</span>
+      </a>
     </nav>
-    <RouterView v-slot="{ Component }">
-      <transition name="zoom" mode="out-in">
-        <component :is="Component"/>
-      </transition>
-    </RouterView>
+    <section id="accueil">
+      <HomeView/>
+    </section>
+    <section id="projets">
+      <ProjectsView/>
+    </section>
+    <section id="parcours">
+      <CarrerView/>
+    </section>
+    <section id="a-propos">
+      <AboutView/>
+    </section>
   </div>
 </template>
 

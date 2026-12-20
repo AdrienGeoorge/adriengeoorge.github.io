@@ -1,5 +1,5 @@
 <template>
-  <RouterLink :to="linkUrl ? linkUrl : '#'" class="box box-with-background" :style="{backgroundImage: 'url(' + backgroundUrl + ')'}">
+  <a :href="linkUrl ? linkUrl : '#'" @click="!linkUrl && $event.preventDefault()" class="box box-with-background" :style="{backgroundImage: 'url(' + backgroundUrl + ')'}">
     <div class="box-content">
       <div class="title">
         <slot name="title"></slot>
@@ -11,7 +11,7 @@
         <slot name="button"></slot>
       </div>
     </div>
-  </RouterLink>
+  </a>
 </template>
 
 <script>

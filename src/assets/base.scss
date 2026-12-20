@@ -14,7 +14,7 @@
 :root {
   --vt-c-white: #ffffff;
   --vt-c-white-soft: #f8f8f8;
-  --vt-c-white-mute: #f2f2f2;
+  --vt-c-white-mute: #F1F1F2;
   --vt-c-light-gray: #e9ecef;
 
   --vt-c-black: #181818;
@@ -46,8 +46,17 @@
 
   --section-gap: 160px;
 
-  --color-nav-button: #e1e1e1;
-  --color-nav-button-selected: #c9c9c9;
+  --color-nav-button: #EEEEF1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 *,
@@ -72,37 +81,56 @@ body {
       display: flex;
       flex-direction: column;
       gap: 2rem;
-      padding: 4em;
+      padding: 3em 4em;
 
       nav {
         display: flex;
         flex-direction: row;
-        gap: 0.75rem;
+        gap: .5rem;
+        margin: auto;
+        padding: .5rem;
+        background-color: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-radius: 3rem;
+        position: sticky;
+        top: 1rem;
+        z-index: 1;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
 
         a {
-          border-radius: 1rem;
+          border-radius: 2rem;
           text-align: center;
-          font-size: 18px;
+          font-family: silka medium, sans-serif;
+          font-size: 16px;
           text-decoration: none;
-          background-color: var(--color-nav-button);
           display: flex;
           flex-direction: row;
-          gap: 1rem;
+          gap: .75rem;
           align-items: center;
-          padding: .75rem 1rem;
+          padding: .5rem 1.25rem;
           color: black;
+          transition: background-color .2s ease;
 
-          &.router-link-active {
-            background-color: var(--color-nav-button-selected);
+          &:hover, &.active {
+            background-color: var(--color-nav-button);
           }
 
           img {
-            width: 30px;
+            width: 24px;
 
             &.me-small {
-              width: 28px;
+              width: 24px;
             }
           }
+        }
+      }
+
+      section {
+        scroll-margin-top: 5rem;
+
+        & + section {
+          margin-top: 2rem;
         }
       }
 
@@ -690,14 +718,15 @@ p {
         nav {
           flex-wrap: wrap;
           justify-content: center;
+          gap: .25rem;
 
           a {
-            img {
-              width: 25px;
+            font-size: 15px;
+            gap: .5rem;
+            padding: .625rem 1rem;
 
-              &.me-small {
-                width: 23px;
-              }
+            img, img.me-small {
+              width: 20px;
             }
           }
         }
@@ -711,10 +740,16 @@ p {
     #app {
       .main {
         nav {
-          gap: 0.5rem;
+          a {
+            padding: .625rem;
 
-          .me-small {
-            width: 25px;
+            span {
+              display: none;
+            }
+
+            img, img.me-small {
+              width: 24px;
+            }
           }
         }
 
