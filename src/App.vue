@@ -2,7 +2,7 @@
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 import HomeView from './views/HomeView.vue'
 import ProjectsView from './views/ProjectsView.vue'
-import CarrerView from './views/CarrerView.vue'
+import CarrerView from './views/CareerView.vue'
 import AboutView from './views/AboutView.vue'
 
 const sections = ['accueil', 'projets', 'parcours', 'a-propos']

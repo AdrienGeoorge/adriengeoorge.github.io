@@ -59,7 +59,7 @@ const closeProject = async () => {
           <img src="@/assets/images/projects/merit/merit-logo.svg" alt="MERIT" class="project-logo">
         </div>
         <p class="project-description">L'outil RH qui a remplacé les fichiers Excel.</p>
-        <p class="project-stack">Symfony 5 · Bootstrap</p>
+        <p class="project-stack">Symfony 5 · Bootstrap · Gestion de projet</p>
         <button type="button" class="project-button" @click="openProject('merit', $event)">Y jeter un coup d'œil</button>
       </article>
 
@@ -83,7 +83,10 @@ const closeProject = async () => {
                      :logo="require('@/assets/images/projects/triplaning/logo.png')"
                      logo-alt="Triplaning"
                      :tags="['Vue 3', 'Symfony 6', 'API Platform', 'React Native']"
-                     :link="{ url: 'https://triplaning.com', label: 'Voir le site' }"
+                     :links="[
+                       { url: 'https://triplaning.com', label: 'Voir le site' },
+                       { url: 'https://testflight.apple.com/join/BURD2UdQ', label: 'Tester la bêta iOS', secondary: true }
+                     ]"
                      :next="{ id: 'cosplay', name: 'Cosplay' }"
                      @close="closeProject"
                      @next="openedProject = $event">
@@ -135,7 +138,7 @@ const closeProject = async () => {
                      :logo="require('@/assets/images/projects/cosplay/cosplay-logo.png')"
                      logo-alt="Cosplay"
                      :tags="['React Native', 'Node.js', 'GraphQL']"
-                     :link="{ url: 'https://github.com/ProjectSocialCosplay', label: 'Accéder au repository GitHub' }"
+                     :links="[{ url: 'https://github.com/ProjectSocialCosplay', label: 'Accéder au repository GitHub' }]"
                      :next="{ id: 'merit', name: 'Merit' }"
                      @close="closeProject"
                      @next="openedProject = $event">
@@ -160,16 +163,17 @@ const closeProject = async () => {
                      key="merit"
                      id="merit"
                      title="Un outil pour les ressources humaines"
-                     subtitle="Un outil interne que j'ai développé pendant mon alternance à la CPAM des Hauts-de-Seine."
+                     subtitle="Un outil interne que j'ai développé seul pendant mon alternance à la CPAM des Hauts-de-Seine."
                      :logo="require('@/assets/images/projects/merit/merit-logo.svg')"
                      logo-alt="MERIT"
-                     :tags="['Symfony 5', 'Bootstrap']"
+                     :tags="['Symfony 5', 'Bootstrap', 'Gestion de projet']"
                      :next="{ id: 'habbox', name: 'Habbox' }"
                      @close="closeProject"
                      @next="openedProject = $event">
           <template #description>
             <p>Cet outil a pour but de simplifier les campagnes salariales internes de l'entreprise.</p>
             <p>Avant ce projet, les propositions de mesures salariales passaient par un fichier Excel envoyé de mail en mail entre les responsables et les directeurs, et la RH devait ensuite tout consolider à la main.</p>
+            <p>Je suis l'unique développeur du projet et il n'y a pas de chef de projet : je gère directement la relation avec la MOA. Réunions, traitement des demandes d'évolution, PV de validation des versions... je pilote le projet de bout en bout.</p>
           </template>
           <div class="show-gallery merit-gallery">
             <div class="show-tile t1">

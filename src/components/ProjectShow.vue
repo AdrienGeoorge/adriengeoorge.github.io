@@ -9,7 +9,7 @@ const props = defineProps({
   logo: { type: String, required: true },
   logoAlt: { type: String, required: true },
   tags: { type: Array, default: () => [] },
-  link: { type: Object, default: null },
+  links: { type: Array, default: () => [] },
   note: { type: String, default: null },
   next: { type: Object, required: true },
   grouped: { type: Boolean, default: true }
@@ -59,12 +59,20 @@ onBeforeUnmount(() => {
           <ul v-if="tags.length" class="project-show-tags">
             <li v-for="tag in tags" :key="tag">{{ tag }}</li>
           </ul>
-          <a v-if="link" :href="link.url" target="_blank" rel="noopener" class="project-show-link">
-            {{ link.label }}
-            <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true">
-              <path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
+          <div v-if="links.length" class="project-show-links">
+            <a v-for="link in links"
+               :key="link.url"
+               :href="link.url"
+               target="_blank"
+               rel="noopener"
+               class="project-show-link"
+               :class="{ secondary: link.secondary }">
+              {{ link.label }}
+              <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true">
+                <path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
           <p v-if="note" class="project-show-note">{{ note }}</p>
         </div>
       </header>
