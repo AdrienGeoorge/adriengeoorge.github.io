@@ -29,7 +29,7 @@ const closeProject = async () => {
         <div class="project-card-head">
           <div>
             <div class="project-brand">
-              <img src="@/assets/images/projects/triplaning/logo.png" alt="" class="project-app-icon">
+              <img src="@/assets/images/projects/triplaning/logo.webp" alt="" class="project-app-icon">
               <h3>Triplaning</h3>
             </div>
             <p class="project-description">Un projet personnel que je conçois et développe seul, de l'API jusqu'à l'app iOS, pour organiser des voyages seul ou entre amis.</p>
@@ -42,16 +42,16 @@ const closeProject = async () => {
           <button type="button" class="project-button" @click="openProject('triplaning', $event)">Découvrir le projet</button>
         </div>
         <div class="project-browser">
-          <img src="@/assets/images/projects/triplaning/home.jpg" alt="Page d'accueil de Triplaning">
+          <img src="@/assets/images/projects/triplaning/home.webp" alt="Page d'accueil de Triplaning">
         </div>
       </article>
 
       <article class="project-card cosplay">
-        <img src="@/assets/images/projects/cosplay/cosplay-logo.png" alt="Cosplay" class="project-logo">
+        <img src="@/assets/images/projects/cosplay/cosplay-logo.webp" alt="Cosplay" class="project-logo">
         <p class="project-description">Un réseau social mobile, réalisé en équipe pendant mon Mastère.</p>
         <p class="project-stack">React Native · Node.js · GraphQL</p>
         <button type="button" class="project-button" @click="openProject('cosplay', $event)">Découvrir</button>
-        <img src="@/assets/images/projects/cosplay/phone.png" alt="Écran d'un post dans l'application Cosplay" class="project-phone">
+        <img src="@/assets/images/projects/cosplay/phone.webp" alt="Écran d'un post dans l'application Cosplay" class="project-phone">
       </article>
 
       <article class="project-card merit">
@@ -80,7 +80,7 @@ const closeProject = async () => {
                      id="triplaning"
                      title="Une application web et iOS"
                      subtitle="Un projet personnel que je conçois et développe seul."
-                     :logo="require('@/assets/images/projects/triplaning/logo.png')"
+                     :logo="require('@/assets/images/projects/triplaning/logo.webp')"
                      logo-alt="Triplaning"
                      :tags="['Vue 3', 'Symfony 6', 'API Platform', 'React Native']"
                      :links="[
@@ -135,7 +135,7 @@ const closeProject = async () => {
                      id="cosplay"
                      title="Une application mobile"
                      subtitle="Un projet scolaire réalisé en groupe lors de mon Mastère Développement Web & Mobile."
-                     :logo="require('@/assets/images/projects/cosplay/cosplay-logo.png')"
+                     :logo="require('@/assets/images/projects/cosplay/cosplay-logo.webp')"
                      logo-alt="Cosplay"
                      :tags="['React Native', 'Node.js', 'GraphQL']"
                      :links="[{ url: 'https://github.com/ProjectSocialCosplay', label: 'Accéder au repository GitHub' }]"
@@ -148,13 +148,13 @@ const closeProject = async () => {
           </template>
           <div class="show-gallery cosplay-gallery">
             <div class="show-tile">
-              <img src="@/assets/images/projects/cosplay/phone-1.png" alt="Écran d'inscription de l'application" class="show-phone">
+              <img src="@/assets/images/projects/cosplay/phone-1.webp" alt="Écran d'inscription de l'application" class="show-phone">
             </div>
             <div class="show-tile">
-              <img src="@/assets/images/projects/cosplay/phone-2.png" alt="Écran de profil de l'application" class="show-phone">
+              <img src="@/assets/images/projects/cosplay/phone-2.webp" alt="Écran de profil de l'application" class="show-phone">
             </div>
             <div class="show-tile">
-              <img src="@/assets/images/projects/cosplay/phone.png" alt="Écran d'un post de l'application" class="show-phone">
+              <img src="@/assets/images/projects/cosplay/phone.webp" alt="Écran d'un post de l'application" class="show-phone">
             </div>
           </div>
         </ProjectShow>

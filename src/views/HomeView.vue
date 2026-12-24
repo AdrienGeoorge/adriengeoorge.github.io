@@ -19,7 +19,7 @@ const cvUrl = process.env.BASE_URL + 'cv.pdf'
         <path d="M0 70 C90 85 170 60 250 35 C320 14 370 6 400 0 L400 320 L0 320 Z" fill="#e8ae8f"/>
         <path d="M0 270 C110 250 250 265 400 235 L400 320 L0 320 Z" fill="#b46a78"/>
       </svg>
-      <img class="hero-memoji" src="@/assets/images/me.png" alt="">
+      <img class="hero-memoji" src="@/assets/images/me.webp" alt="">
 
       <div class="hero-content">
         <h1>Hey,<br>moi c'est<br>Adrien.</h1>

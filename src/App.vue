@@ -62,7 +62,7 @@ onBeforeUnmount(() => {
         <span>Parcours</span>
       </a>
       <a href="#a-propos" title="A propos de moi" :class="{ active: activeSection === 'a-propos' }">
-        <img src="@/assets/images/me-small.png" alt="A propos de moi" class="me-small">
+        <img src="@/assets/images/me-small.webp" alt="A propos de moi" class="me-small">
         <span>À propos</span>
       </a>
     </nav>
