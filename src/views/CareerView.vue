@@ -1,5 +1,5 @@
 <script setup>
-import CarrerLine from '../components/CarrerLine.vue'
+import JobBox from '../components/JobBox.vue'
 import SkillBox from '../components/SkillBox.vue'
 </script>
 
@@ -53,53 +53,41 @@ import SkillBox from '../components/SkillBox.vue'
         <SkillBox color="#ef5b25">Postman</SkillBox>
       </div>
     </div>
-    <div class="box career">
-      <div class="box-content">
-        <div class="title">Mon parcours professionnel</div>
-        <div class="description">Pour vous donner un historique...</div>
-
-        <div class="career-lines">
-          <CarrerLine :image="require('@/assets/images/companies/cpam.png')">
-            <template #title>Analyste programmeur</template>
-            <template #company>CPAM des Hauts-de-Seine, Nanterre (92)</template>
-            <template #date>Septembre 2019 - Aujourd'hui</template>
-            - Expérience en alternance durant 3 ans qui a débouchée sur un CDI<br>
-            - Développement de deux nouvelles applications et maintenance évolutive d'une application nationale
-          </CarrerLine>
-
-          <CarrerLine :image="require('@/assets/images/companies/gaston-berger.png')">
-            <template #title>Développeur web</template>
-            <template #company>Lycée Gaston Berger - MarieTeam, Lille (59)</template>
-            <template #date>Septembre 2018 - Mai 2019</template>
-            - Expérience en milieu scolaire<br>
-            - Elaboration de documents techniques<br>
-            - Développement d'un site web ainsi que d'un client lourd
-          </CarrerLine>
-
-          <CarrerLine :image="require('@/assets/images/companies/beware.png')">
-            <template #title>Développeur web</template>
-            <template #company>Be-Ware Informatique, Saint-Quentin (02)</template>
-            <template #date>Janvier - Février 2019</template>
-            - Stage de validation du diplôme de BTS SIO<br>
-            - Continuité des travaux commencés lors de mes précédents stages
-          </CarrerLine>
-
-          <CarrerLine :image="require('@/assets/images/companies/beware.png')">
-            <template #title>Développeur web</template>
-            <template #company>Be-Ware Informatique, Saint-Quentin (02)</template>
-            <template #date>Juillet - Août 2018</template>
-            - Première expérience en CDD pour un contrat d'été
-          </CarrerLine>
-
-          <CarrerLine :image="require('@/assets/images/companies/beware.png')">
-            <template #title>Développeur web</template>
-            <template #company>Be-Ware Informatique, Saint-Quentin (02)</template>
-            <template #date>Mai - Juin 2018</template>
-            - Premier stage dans le domaine du développement<br>
-            - Découverte du framework Symfony et développement de bundles applicatifs
-          </CarrerLine>
-        </div>
-      </div>
-    </div>
+    <JobBox :image="require('@/assets/images/companies/beware.png')">
+      <template #title>Développeur web</template>
+      <template #company>Be-Ware Informatique, Saint-Quentin (02)</template>
+      <template #date>Janvier - Février 2019</template>
+      <template #tasks>
+        <p>Stage de validation du BTS SIO</p>
+        <p>Suite des travaux commencés lors de mes précédents stages</p>
+      </template>
+    </JobBox>
+    <JobBox :image="require('@/assets/images/companies/gaston-berger.png')">
+      <template #title>Développeur web</template>
+      <template #company>Lycée Gaston Berger - MarieTeam, Lille (59)</template>
+      <template #date>Septembre 2018 - Mai 2019</template>
+      <template #tasks>
+        <p>Expérience en milieu scolaire</p>
+        <p>Rédaction de documents techniques</p>
+        <p>Site web et client lourd</p>
+      </template>
+    </JobBox>
+    <JobBox :image="require('@/assets/images/companies/beware.png')">
+      <template #title>Développeur web</template>
+      <template #company>Be-Ware Informatique, Saint-Quentin (02)</template>
+      <template #date>Juillet - Août 2018</template>
+      <template #tasks>
+        <p>Première expérience en CDD pour un contrat d'été</p>
+      </template>
+    </JobBox>
+    <JobBox :image="require('@/assets/images/companies/beware.png')">
+      <template #title>Développeur web</template>
+      <template #company>Be-Ware Informatique, Saint-Quentin (02)</template>
+      <template #date>Mai - Juin 2018</template>
+      <template #tasks>
+        <p>Premier stage en développement web</p>
+        <p>Découverte de Symfony et création de bundles</p>
+      </template>
+    </JobBox>
   </div>
 </template>
