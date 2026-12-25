@@ -4,11 +4,9 @@ import SkillBox from '../components/SkillBox.vue'
 </script>
 
 <template>
-  <div class="content">
-    <div class="section-header">
-      <h2>Parcours</h2>
-      <p>De mon premier stage en 2018 à mon poste actuel à la CPAM.</p>
-    </div>
+  <div class="section-header">
+    <h2>Parcours</h2>
+    <p>De mon premier stage en 2018 à mon poste actuel à la CPAM.</p>
   </div>
   <div class="career-grid">
     <div class="hero">

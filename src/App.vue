@@ -1,9 +1,10 @@
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from 'vue'
-import HomeView from './views/HomeView.vue'
-import ProjectsView from './views/ProjectsView.vue'
-import CarrerView from './views/CareerView.vue'
-import AboutView from './views/AboutView.vue'
+import HomeView from '@/views/HomeView.vue'
+import ProjectsView from '@/views/ProjectsView.vue'
+import CareerView from '@/views/CareerView.vue'
+import AboutView from '@/views/AboutView.vue'
+import Footer from '@/components/Footer.vue'
 
 const sections = ['accueil', 'projets', 'parcours', 'a-propos']
 const activeSection = ref(sections[0])
@@ -73,11 +74,12 @@ onBeforeUnmount(() => {
       <ProjectsView/>
     </section>
     <section id="parcours">
-      <CarrerView/>
+      <CareerView/>
     </section>
     <section id="a-propos">
       <AboutView/>
     </section>
+    <Footer/>
   </div>
 </template>
 

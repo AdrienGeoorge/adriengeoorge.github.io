@@ -3,11 +3,9 @@ import AboutHobby from '../components/AboutHobby.vue'
 </script>
 
 <template>
-  <div class="content">
-    <div class="section-header">
-      <h2>À propos</h2>
-      <p>Ce qui m'anime, au travail comme en dehors.</p>
-    </div>
+  <div class="section-header">
+    <h2>À propos</h2>
+    <p>Ce qui m'anime, au travail comme en dehors.</p>
   </div>
   <div class="about-grid">
     <div class="about-portrait">
