@@ -23,7 +23,7 @@ const cvUrl = process.env.BASE_URL + 'cv.pdf'
 
       <div class="hero-content">
         <h1>Hey,<br>moi c'est<br>Adrien.</h1>
-        <p>Développeur Full-Stack, passionné par les nouvelles technologies et notamment l'IoT.</p>
+        <p>Développeur Full-Stack, de l'API jusqu'à l'application mobile.</p>
         <div class="hero-buttons">
           <a href="#projets" class="hero-button primary">Découvrir mes projets</a>
           <a :href="cvUrl" class="hero-button secondary" download>

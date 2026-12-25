@@ -16,7 +16,7 @@ import AboutHobby from '../components/AboutHobby.vue'
     </div>
     <div class="about-intro">
       <h3>Passionné par l'informatique et les nouvelles technologies depuis l'adolescence.</h3>
-      <p>Abonné à l'actualité tech, je passe beaucoup de temps à lire des articles sur les avancées technologiques.</p>
+      <p>Abonné à l'actualité tech, je passe beaucoup de temps à lire des articles sur les avancées technologiques, avec un faible pour l'IoT et les objets connectés.</p>
       <p>Je conçois et réalise des applications web. Le design m'intéresse grandement, et je travaille beaucoup sur ce point afin de m'améliorer.</p>
       <p>Mes expériences m'ont permis de découvrir la gestion de projets et d'être en charge du pilotage, du développement et du suivi d'un projet from scratch.</p>
       <ul class="about-diplomas">

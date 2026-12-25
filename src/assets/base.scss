@@ -929,6 +929,97 @@ body {
               margin: 0;
               line-height: 1.2;
             }
+
+            .job-context {
+              margin-bottom: .25rem;
+              line-height: 1.45;
+              color: var(--color-heading);
+            }
+
+            .job-period {
+              line-height: 1.35;
+
+              span {
+                display: block;
+                margin-bottom: .25rem;
+                font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+                font-size: 12px;
+                letter-spacing: .02em;
+                color: var(--color-text-muted);
+              }
+            }
+          }
+        }
+
+        .job-missions ~ .job {
+          grid-column: span 2;
+        }
+
+        .job-missions {
+          grid-column: span 2;
+          grid-row: span 2;
+          padding: 2.25rem 2.5rem;
+          border-radius: .5rem;
+          background-color: var(--color-background);
+
+          .job-missions-list {
+            margin: 1.75rem 0 0;
+            padding: 0;
+            list-style: none;
+          }
+
+          .job-mission {
+            display: flex;
+            flex-direction: column;
+            gap: .625rem;
+            padding: 1.25rem 0;
+            border-top: 1px solid var(--color-divider);
+
+            &:first-child {
+              padding-top: 0;
+              border-top: 0;
+            }
+
+            &:last-child {
+              padding-bottom: 0;
+            }
+          }
+
+          .job-mission-label {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 13px;
+            letter-spacing: .02em;
+            color: var(--color-plum);
+          }
+
+          .job-mission-body p {
+            margin: 0;
+            font-size: 16px;
+            line-height: 1.5;
+            letter-spacing: 0;
+            color: var(--color-heading);
+
+            & + p {
+              margin-top: .5rem;
+            }
+          }
+
+          .job-mission-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .375rem;
+            margin: .75rem 0 0;
+            padding: 0;
+            list-style: none;
+
+            li {
+              padding: .3rem .7rem;
+              border-radius: 2rem;
+              background-color: var(--color-key);
+              font-size: 13px;
+              letter-spacing: 0;
+              color: var(--color-text-soft);
+            }
           }
         }
       }
@@ -1005,7 +1096,7 @@ body {
           grid-column: span 8;
           display: flex;
           flex-direction: column;
-          padding: 2.25rem 2.5rem 3em;
+          padding: 2.25rem 2.5rem;
           background-color: var(--color-background);
           border-radius: 0.5rem;
 
@@ -1022,15 +1113,15 @@ body {
               align-items: center;
               justify-content: center;
               flex-direction: column;
-              gap: .625rem;
-              min-height: 7.5rem;
-              padding: 1rem .5rem;
+              gap: .5rem;
+              min-height: 5.5rem;
+              padding: .875rem .5rem;
               border-radius: 1rem;
               background-color: var(--color-key);
 
               img {
-                width: 40px;
-                height: 40px;
+                width: 32px;
+                height: 32px;
                 transform: scale(var(--icon-scale, 1));
                 transition: transform .3s cubic-bezier(.34, 1.56, .64, 1);
 
@@ -1046,7 +1137,7 @@ body {
               span {
                 font-family: silka medium, sans-serif;
                 font-weight: 500;
-                font-size: 15px;
+                font-size: 14px;
                 line-height: 1.2;
                 letter-spacing: -.01em;
                 color: var(--color-heading);
@@ -1060,7 +1151,7 @@ body {
           grid-column: span 4;
           display: flex;
           flex-direction: column;
-          padding: 2.25rem 2.5rem 3em;
+          padding: 2.25rem 2.5rem;
           background-color: var(--color-background);
           border-radius: 0.5rem;
 
@@ -1075,14 +1166,14 @@ body {
             .about-lang-item {
               display: flex;
               align-items: center;
-              gap: 1rem;
-              padding: 1rem 1.5rem;
+              gap: .875rem;
+              padding: .75rem 1.25rem;
               border-radius: 1rem;
               background-color: var(--color-key);
 
               img {
-                width: 30px;
-                height: 30px;
+                width: 26px;
+                height: 26px;
                 transition: transform .3s cubic-bezier(.34, 1.56, .64, 1);
               }
 
@@ -1093,7 +1184,7 @@ body {
               span {
                 font-family: silka medium, sans-serif;
                 font-weight: 500;
-                font-size: 17px;
+                font-size: 16px;
                 line-height: 1.2;
                 letter-spacing: -.01em;
                 color: var(--color-heading);
@@ -1123,6 +1214,15 @@ body {
         border-top: 1px solid var(--color-divider);
         margin-top: 2rem;
         padding-top: 2rem;
+
+        .footer-legal {
+          margin: 2.5rem 0 0;
+          padding: 0 .25rem;
+          font-size: 12px;
+          line-height: 1.6;
+          letter-spacing: 0;
+          color: var(--color-text-muted);
+        }
 
         .footer-links {
           display: flex;
@@ -1806,6 +1906,15 @@ p {
         .career-grid {
           grid-template-columns: repeat(2, minmax(0, 1fr));
 
+          .job-missions {
+            grid-column: 1 / -1;
+            grid-row: auto;
+          }
+
+          .job-missions ~ .job {
+            grid-column: span 1;
+          }
+
           .hero {
             grid-column: 1 / -1;
           }
@@ -2023,9 +2132,17 @@ p {
 
           > *,
           .hero,
-          .skills {
+          .skills,
+          .job-missions {
             grid-column: 1 / -1;
           }
+
+          .job,
+          .job-missions {
+            padding: 1.75rem 1.25rem;
+            border-radius: 1.25rem;
+          }
+
 
           .skills {
             padding: 1.75rem 1.25rem;
@@ -2093,7 +2210,7 @@ p {
             grid-template-columns: repeat(2, minmax(0, 1fr));
 
             .about-hobby {
-              min-height: 6.5rem;
+              min-height: 5rem;
             }
           }
 

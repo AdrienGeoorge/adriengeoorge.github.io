@@ -31,7 +31,7 @@ const closeProject = async () => {
             <img src="@/assets/images/projects/triplaning/logo.webp" alt="" class="project-app-icon">
             <h3>Triplaning</h3>
           </div>
-          <p class="project-description">Un projet personnel que je conçois et développe seul, de l'API jusqu'à l'app iOS, pour organiser des voyages seul ou entre amis.</p>
+          <p class="project-description">Un projet personnel que je conçois et développe seul, de l'API jusqu'à l'app iOS, pour organiser ses voyages en solo ou entre amis.</p>
           <p class="project-stack">
             <span class="project-stack-label">Web</span> Vue 3 ·
             <span class="project-stack-label">API</span> Symfony 6 ·
@@ -67,7 +67,7 @@ const closeProject = async () => {
         <img src="@/assets/images/projects/habbox/habbox-logo.gif" alt="Habbox" class="project-logo">
       </div>
       <p class="project-description">Le site d'un jeu vidéo en ligne, refondu deux fois.</p>
-      <p class="project-stack">Symfony 6 · UI/UX</p>
+      <p class="project-stack">Symfony 6 · UI/UX · 57 000 inscrits</p>
       <button type="button" class="project-button" @click="openProject('habbox', $event)">Explorer</button>
     </article>
   </div>
@@ -170,7 +170,7 @@ const closeProject = async () => {
                    @close="closeProject"
                    @next="openedProject = $event">
         <template #description>
-          <p>Cet outil a pour but de simplifier les campagnes salariales internes de l'entreprise.</p>
+          <p>Cet outil a pour but de simplifier les campagnes salariales internes de l'entreprise. Utilisé depuis 2022 par 2 caisses, il intéresse 3 autres caisses pour 2027.</p>
           <p>Avant ce projet, les propositions de mesures salariales passaient par un fichier Excel envoyé de mail en mail entre les responsables et les directeurs, et la RH devait ensuite tout consolider à la main.</p>
           <p>Je suis l'unique développeur du projet et il n'y a pas de chef de projet : je gère directement la relation avec la MOA. Réunions, traitement des demandes d'évolution, PV de validation des versions... je pilote le projet de bout en bout.</p>
         </template>
@@ -198,13 +198,13 @@ const closeProject = async () => {
                    :logo="require('@/assets/images/projects/habbox/habbox-logo.gif')"
                    logo-alt="Habbox"
                    :tags="['Symfony 6', 'UI/UX']"
-                   note="Repository en privé pour éviter les vols."
+                   note="Code source privé."
                    :next="{ id: 'triplaning', name: 'Triplaning' }"
                    :grouped="false"
                    @close="closeProject"
                    @next="openedProject = $event">
         <template #description>
-          <p>Ce jeu vidéo a ouvert ses portes en 2016 et accueille chaque jour plusieurs joueurs passionnés par la construction d'appartements.</p>
+          <p>Ce jeu vidéo a ouvert ses portes en 2016 et compte aujourd'hui plus de 57 000 inscrits, passionnés par la construction d'appartements.</p>
           <p>C'est en 2021 que l'on m'a contacté pour refondre totalement le design du site, qui commençait à se faire vieux, et y ajouter quelques fonctionnalités.</p>
           <p>En 2023, dans l'optique de proposer une v4, j'ai refondu le site complètement pour le moderniser, aussi bien côté back (Symfony 6) que côté front (refonte du design).</p>
         </template>

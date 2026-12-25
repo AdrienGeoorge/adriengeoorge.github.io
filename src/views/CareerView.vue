@@ -22,8 +22,8 @@ import SkillBox from '../components/SkillBox.vue'
         <h2>Analyste<br>programmeur</h2>
         <p class="hero-company">CPAM des Hauts-de-Seine, Nanterre (92)</p>
         <p class="hero-description">
-          Trois ans d’alternance qui ont débouché sur un CDI.<br>
-          Développement de deux nouvelles applications et maintenance évolutive d’une application nationale.
+          Trois ans d'alternance qui ont débouché sur un CDI.<br>
+          Je développe seul l'outil RH MERIT et je fais évoluer, en équipe, une application nationale et d'autres outils internes.
         </p>
       </div>
     </div>
@@ -51,40 +51,62 @@ import SkillBox from '../components/SkillBox.vue'
         <SkillBox color="#ef5b25">Postman</SkillBox>
       </div>
     </div>
-    <JobBox>
-      <template #title>Développeur web</template>
-      <template #company>Be-Ware Informatique, Saint-Quentin (02)</template>
-      <template #date>Janvier - Février 2019</template>
-      <template #tasks>
-        <p>Stage de validation du BTS SIO</p>
-        <p>Suite des travaux commencés lors de mes précédents stages</p>
-      </template>
-    </JobBox>
+    <div class="job-missions">
+      <div class="sub-section-title">Mes missions à la CPAM</div>
+      <div class="sub-section-description">Ce que je fais au quotidien depuis 2019.</div>
+      <ul class="job-missions-list">
+        <li class="job-mission">
+          <span class="job-mission-label">MERIT</span>
+          <div class="job-mission-body">
+            <p>L'outil RH des campagnes salariales, utilisé depuis 2022 par 2 caisses, et 3 autres sont intéressées pour 2027. Je suis l'unique développeur et il n'y a pas de chef de projet : je gère directement la relation avec la MOA.</p>
+            <ul class="job-mission-tags">
+              <li>Réunions MOA</li>
+              <li>Demandes d'évolution</li>
+              <li>PV de validation</li>
+              <li>Sécurité</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job-mission">
+          <span class="job-mission-label">App nationale</span>
+          <div class="job-mission-body">
+            <p>L'application de recouvrement et de suivi des créances, déployée dans tous les départements, outre-mer compris.</p>
+            <p>Dans une équipe d'une dizaine de personnes, je développe de nouvelles fonctionnalités, assure la maintenance et participe à sa refonte complète.</p>
+            <ul class="job-mission-tags">
+              <li>Symfony 7</li>
+              <li>PHP 8</li>
+              <li>CI/CD</li>
+              <li>Tests unitaires</li>
+              <li>Clean code et refactorisation</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job-mission">
+          <span class="job-mission-label">Outils internes</span>
+          <div class="job-mission-body">
+            <p>La maintenance évolutive de divers outils locaux, utilisés en interne.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
     <JobBox>
       <template #title>Développeur web</template>
       <template #company>Lycée Gaston Berger - MarieTeam, Lille (59)</template>
       <template #date>Septembre 2018 - Mai 2019</template>
       <template #tasks>
-        <p>Expérience en milieu scolaire</p>
-        <p>Rédaction de documents techniques</p>
+        <p class="job-context">Projet en milieu scolaire : MarieTeam est une application de réservation de traversées maritimes, avec une administration permettant la gestion des traversées et la validation des réservations.</p>
         <p>Site web et client lourd</p>
+        <p>Rédaction de documents techniques</p>
       </template>
     </JobBox>
     <JobBox>
       <template #title>Développeur web</template>
       <template #company>Be-Ware Informatique, Saint-Quentin (02)</template>
-      <template #date>Juillet - Août 2018</template>
+      <template #date>Mai 2018 - Février 2019</template>
       <template #tasks>
-        <p>Première expérience en CDD pour un contrat d'été</p>
-      </template>
-    </JobBox>
-    <JobBox>
-      <template #title>Développeur web</template>
-      <template #company>Be-Ware Informatique, Saint-Quentin (02)</template>
-      <template #date>Mai - Juin 2018</template>
-      <template #tasks>
-        <p>Premier stage en développement web</p>
-        <p>Découverte de Symfony et création de bundles</p>
+        <p class="job-period"><span>Mai – Juin 2018</span>Premier stage : découverte de Symfony et création de bundles</p>
+        <p class="job-period"><span>Juillet – Août 2018</span>CDD pour un contrat d'été</p>
+        <p class="job-period"><span>Janvier – Février 2019</span>Stage de validation du BTS SIO</p>
       </template>
     </JobBox>
   </div>

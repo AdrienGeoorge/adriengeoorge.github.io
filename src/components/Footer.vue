@@ -29,5 +29,10 @@ const cvUrl = process.env.BASE_URL + 'cv.pdf'
         </svg>
       </a>
     </div>
+    <p class="footer-legal">
+      Éditeur : Adrien GEORGE · contact@adriengeorge.fr<br>
+      Hébergement : OVH SAS, 2 rue Kellermann, 59100 Roubaix, France (adriengeorge.fr) ·
+      GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (adriengeoorge.github.io)
+    </p>
   </footer>
 </template>
