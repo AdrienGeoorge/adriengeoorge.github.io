@@ -2,7 +2,7 @@
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 
 // eslint-disable-next-line no-undef
-const props = defineProps({
+defineProps({
   id: { type: String, required: true },
   title: { type: String, required: true },
   subtitle: { type: String, required: true },
@@ -19,7 +19,6 @@ const props = defineProps({
 const emit = defineEmits(['close', 'next'])
 
 const closeButton = ref(null)
-const logoSrc = props.logo + '?v=' + Date.now()
 
 const onKeydown = (event) => {
   if (event.key === 'Escape') emit('close')
@@ -48,7 +47,7 @@ onBeforeUnmount(() => {
     <div class="project-show-content" :class="{ grouped }">
       <header class="project-show-header">
         <div class="project-show-logo">
-          <img :src="logoSrc" :alt="logoAlt">
+          <img :src="logo" :alt="logoAlt">
         </div>
         <div class="project-show-text">
           <h2 :id="id + '-title'">{{ title }}</h2>

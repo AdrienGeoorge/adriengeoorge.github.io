@@ -3,26 +3,34 @@ import { ref, nextTick } from 'vue'
 
 const commands = {
   whoami: [
-    'Adrien George - Développeur Full-Stack, basé à Paris.',
+    'Adrien GEORGE - Développeur Full-Stack, basé à Paris.',
+    'Analyste programmeur à la CPAM des Hauts-de-Seine depuis 2019.',
     'Diplômé d\'un Mastère Développement Web & Mobile et d\'un Mastère Architecte Big Data.'
   ],
   stack: [
-    'Front : HTML5, CSS3, JavaScript, VueJS, React Native, Bootstrap et Tailwind',
-    'Back  : PHP, Symfony et Python',
-    'Autre : MariaDB, PostgreSQL, Git et Docker'
+    'Front  : HTML5, CSS3, JavaScript, Vue.js, Tailwind et Bootstrap',
+    'Mobile : React Native',
+    'Back   : PHP, Symfony, API Platform, Node.js, GraphQL et Python',
+    'BDD    : MariaDB et PostgreSQL',
+    'Outils : Git, Docker et Postman'
   ],
   projets: [
-    'Cosplay - Application mobile (React Native, NodeJS / GraphQL)',
-    'MERIT   - Outil RH pour les campagnes salariales (Symfony 5)',
-    'Habbox  - Site web d\'un jeu en ligne (Symfony 6)'
+    'Triplaning - Voyages entre amis, web et iOS (Vue 3, Symfony 6, React Native)',
+    'MERIT      - Outil RH des campagnes salariales, piloté seul (Symfony 5)',
+    'Cosplay    - Réseau social mobile en équipe (React Native, Node.js, GraphQL)',
+    'Habbox     - Site d\'un jeu vidéo en ligne, refondu deux fois (Symfony 6)'
   ],
   parcours: [
     '2019 → aujourd\'hui  Analyste programmeur - CPAM des Hauts-de-Seine',
-    '2018 → 2019         Développeur web - Lycée Gaston Berger',
-    '2018 → 2019         Développeur web - Be-Ware Informatique'
+    '2018 → 2019         Développeur web - Lycée Gaston Berger (MarieTeam)',
+    '2018 → 2019         Développeur web - Be-Ware Informatique (stages et CDD)'
   ],
   loisirs: [
-    'cinéma, musique, sport, voyages, photo, parcs d\'attractions, shopping, jeux vidéo, musées... et quelques verres.'
+    'cinéma, musique, sorties entre amis, sport, voyages, parcs d\'attractions,',
+    'photo, shopping, jeux vidéo et culture.'
+  ],
+  langues: [
+    'Français, avec des notions d\'anglais, d\'espagnol et d\'italien.'
   ],
   contact: [
     { text: 'contact@adriengeorge.fr', href: 'mailto:contact@adriengeorge.fr' },
@@ -31,13 +39,13 @@ const commands = {
   ],
   help: [
     'Liste des commandes disponibles :',
-    'whoami, stack, projets, parcours, loisirs, contact, clear'
+    'whoami, stack, projets, parcours, loisirs, langues, contact, clear'
   ]
 }
 
 const entries = ref([
   { command: 'whoami', output: commands.whoami },
-  { command: 'stack', output: commands.stack }
+  { command: 'help', output: commands.help }
 ])
 const input = ref('')
 const inputEl = ref(null)
