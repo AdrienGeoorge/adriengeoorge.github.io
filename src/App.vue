@@ -50,15 +50,15 @@ onBeforeUnmount(() => {
   <div class="main">
     <nav>
       <a href="#accueil" title="Accueil" :class="{ active: activeSection === 'accueil' }">
-        <img src="@/assets/images/emojis/house.png" alt="Accueil" class="emoji-icon">
+        <img src="@/assets/images/emojis/house.webp" alt="Accueil" class="emoji-icon">
         <span>Accueil</span>
       </a>
       <a href="#projets" title="Mes projets" :class="{ active: activeSection === 'projets' }">
-        <img src="@/assets/images/emojis/computer.png" alt="Mes projets" class="emoji-icon">
+        <img src="@/assets/images/emojis/computer.webp" alt="Mes projets" class="emoji-icon">
         <span>Projets</span>
       </a>
       <a href="#parcours" title="Mon parcours" :class="{ active: activeSection === 'parcours' }">
-        <img src="@/assets/images/emojis/books.png" alt="Mon parcours" class="emoji-icon">
+        <img src="@/assets/images/emojis/books.webp" alt="Mon parcours" class="emoji-icon">
         <span>Parcours</span>
       </a>
       <a href="#a-propos" title="A propos de moi" :class="{ active: activeSection === 'a-propos' }">

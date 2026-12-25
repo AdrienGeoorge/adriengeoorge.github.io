@@ -30,8 +30,8 @@ import SkillBox from '../components/SkillBox.vue'
       </div>
     </div>
     <div class="skills">
-      <div class="title">Mes domaines de compétences</div>
-      <div class="description">Les langages et outils avec lesquels je travaille.</div>
+      <div class="sub-section-title">Mes domaines de compétences</div>
+      <div class="sub-section-description">Les langages et outils avec lesquels je travaille.</div>
       <div class="skills-grid">
         <SkillBox color="#db4b24">HTML5</SkillBox>
         <SkillBox color="#3595d0">CSS3</SkillBox>
@@ -53,7 +53,7 @@ import SkillBox from '../components/SkillBox.vue'
         <SkillBox color="#ef5b25">Postman</SkillBox>
       </div>
     </div>
-    <JobBox :image="require('@/assets/images/companies/beware.png')">
+    <JobBox>
       <template #title>Développeur web</template>
       <template #company>Be-Ware Informatique, Saint-Quentin (02)</template>
       <template #date>Janvier - Février 2019</template>
@@ -62,7 +62,7 @@ import SkillBox from '../components/SkillBox.vue'
         <p>Suite des travaux commencés lors de mes précédents stages</p>
       </template>
     </JobBox>
-    <JobBox :image="require('@/assets/images/companies/gaston-berger.png')">
+    <JobBox>
       <template #title>Développeur web</template>
       <template #company>Lycée Gaston Berger - MarieTeam, Lille (59)</template>
       <template #date>Septembre 2018 - Mai 2019</template>
@@ -72,7 +72,7 @@ import SkillBox from '../components/SkillBox.vue'
         <p>Site web et client lourd</p>
       </template>
     </JobBox>
-    <JobBox :image="require('@/assets/images/companies/beware.png')">
+    <JobBox>
       <template #title>Développeur web</template>
       <template #company>Be-Ware Informatique, Saint-Quentin (02)</template>
       <template #date>Juillet - Août 2018</template>
@@ -80,7 +80,7 @@ import SkillBox from '../components/SkillBox.vue'
         <p>Première expérience en CDD pour un contrat d'été</p>
       </template>
     </JobBox>
-    <JobBox :image="require('@/assets/images/companies/beware.png')">
+    <JobBox>
       <template #title>Développeur web</template>
       <template #company>Be-Ware Informatique, Saint-Quentin (02)</template>
       <template #date>Mai - Juin 2018</template>
